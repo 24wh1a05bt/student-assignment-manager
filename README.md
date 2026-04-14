@@ -47,24 +47,24 @@ The Student Assignment Management System is a full-stack web application designe
 ---
 
 ## Project Structure
-student-assignment-management/
-│
-├── backend/
-│ ├── server.js
-│ └── data.json
-│
-├── frontend/
-│ ├── src/
-│ │ ├── App.js
-│ │ ├── Dashboard.js
-│ │ ├── Login.js
-│ │ ├── Register.js
-│ │ ├── Navbar.js
-│ │ ├── AssignmentsPage.js
-│ │ ├── ChartPage.js
-│ │ └── AssignmentChart.js
-│
-└── README.md
+- student-assignment-management/
+- │
+- ├── backend/
+- │ ├── server.js
+- │ └── data.json
+- │
+- ├── frontend/
+- │ ├── src/
+- │ │ ├── App.js
+- │ │ ├── Dashboard.js
+- │ │ ├── Login.js
+- │ │ ├── Register.js
+- │ │ ├── Navbar.js
+- │ │ ├── AssignmentsPage.js
+- │ │ ├── ChartPage.js
+- │ │ └── AssignmentChart.js
+- │
+- └── README.md
 
 
 ---
@@ -84,23 +84,23 @@ npm install
 npm start
 ```
 ### Running the Application
-Frontend: http://localhost:3000
-Backend: http://localhost:5000
+- Frontend: http://localhost:3000
+- Backend: http://localhost:5000
 
-API Testing
+## API Testing
 
 ### You can test APIs using Postman:
-Register
-Login
-Add Assignment
-Submit Assignment
-View Assignments
+- Register
+- Login
+- Add Assignment
+- Submit Assignment
+- View Assignments
 
 ### Key Concepts Covered
-CRUD Operations
-REST API Development
-JWT Authentication
-Role-Based Access Control
-Data Persistence
-React Routing
-Data Visualization
+- CRUD Operations
+- REST API Development
+- JWT Authentication
+- Role-Based Access Control
+- Data Persistence
+- React Routing
+- Data Visualization
